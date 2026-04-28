@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Smart Event Dashboard</h1>
+
+    <div class="dashboard">
+
+        <!-- FORM -->
+        <div class="form-section">
+            <h2>Add New Event</h2>
+            <form id="eventForm">
+
+                <div class="form-group">
+                    <label>Event Title:</label>
+                    <input type="text" id="eventTitle" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Date:</label>
+                    <input type="date" id="eventDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Category:</label>
+                    <select id="eventCategory">
+                        <option>Conference</option>
+                        <option>Workshop</option>
+                        <option>Meetup</option>
+                        <option>Webinar</option>
+                        <option>Social</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Description:</label>
+                    <textarea id="eventDescription" required></textarea>
+                </div>
+
+                <button type="submit">Add Event</button>
+            </form>
+        </div>
+
+        <!-- EVENTS -->
+        <div class="events-section">
+            <h2>My Events</h2>
+
+            <div class="controls">
+                <button id="clearAllBtn">Clear All</button>
+                <button id="addSampleBtn">Add Sample</button>
+            </div>
+
+            <div id="eventContainer">
+                <div class="empty-state">No events yet. Add your first event!</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DEMO -->
+    <div class="demo-section">
+        <h2>DOM Demo</h2>
+        <div class="demo-box">
+            <div id="demoContent">Press any key...</div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
